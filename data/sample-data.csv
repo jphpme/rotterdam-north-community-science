@@ -1,0 +1,22 @@
+id,address,latitude,longitude,date,measurement_type,value,user_id,visibility
+m-bergweg-2024-05-temp,Bergweg 45,51.9306,4.4772,2024-05-01,Temperature,20.4,owner_alex,public
+m-bergweg-2024-05-humidity,Bergweg 45,51.9306,4.4772,2024-05-01,Humidity,52,owner_alex,public
+m-bergweg-2024-06-temp,Bergweg 45,51.9306,4.4772,2024-06-01,Temperature,21.1,owner_alex,public
+m-bergweg-2024-06-co2,Bergweg 45,51.9306,4.4772,2024-06-01,CO2,645,owner_alex,private
+m-bergweg-2024-07-temp,Bergweg 45,51.9306,4.4772,2024-07-01,Temperature,22.3,owner_alex,public
+m-bergweg-2024-07-humidity,Bergweg 45,51.9306,4.4772,2024-07-01,Humidity,55,owner_alex,public
+m-noordsingel-2024-05-temp,Noordsingel 189,51.9318,4.4807,2024-05-10,Temperature,19.6,owner_fatima,public
+m-noordsingel-2024-05-pm25,Noordsingel 189,51.9318,4.4807,2024-05-10,PM2.5,12,owner_fatima,public
+m-noordsingel-2024-06-temp,Noordsingel 189,51.9318,4.4807,2024-06-10,Temperature,20.4,owner_fatima,public
+m-noordsingel-2024-06-noise,Noordsingel 189,51.9318,4.4807,2024-06-10,Noise,48,owner_fatima,private
+m-noordsingel-2024-07-temp,Noordsingel 189,51.9318,4.4807,2024-07-10,Temperature,21.5,owner_fatima,public
+m-noordsingel-2024-07-pm25,Noordsingel 189,51.9318,4.4807,2024-07-10,PM2.5,10,owner_fatima,public
+m-bentinck-2024-05-temp,Bentinckstraat 62,51.9254,4.4498,2024-05-05,Temperature,20.1,owner_alex,private
+m-bentinck-2024-06-temp,Bentinckstraat 62,51.9254,4.4498,2024-06-05,Temperature,21.0,owner_alex,private
+m-bentinck-2024-06-co2,Bentinckstraat 62,51.9254,4.4498,2024-06-05,CO2,690,owner_alex,private
+m-eudokiaplein-2024-05-temp,Eudokiaplein 8,51.9279,4.4779,2024-05-12,Temperature,19.9,owner_fatima,public
+m-eudokiaplein-2024-05-humidity,Eudokiaplein 8,51.9279,4.4779,2024-05-12,Humidity,58,owner_fatima,public
+m-eudokiaplein-2024-06-temp,Eudokiaplein 8,51.9279,4.4779,2024-06-12,Temperature,20.8,owner_fatima,public
+m-eudokiaplein-2024-06-humidity,Eudokiaplein 8,51.9279,4.4779,2024-06-12,Humidity,57,owner_fatima,private
+m-eudokiaplein-2024-07-temp,Eudokiaplein 8,51.9279,4.4779,2024-07-12,Temperature,21.6,owner_fatima,public
+m-eudokiaplein-2024-07-humidity,Eudokiaplein 8,51.9279,4.4779,2024-07-12,Humidity,55,owner_fatima,public
