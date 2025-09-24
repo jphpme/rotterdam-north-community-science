@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-api-base="http://127.0.0.1:8787">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rotterdam North Community Science</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha512-sA+e2H1LgCsP2Vq6KYFAsktwVDqveufqdpypu32n7Z1xMqHDD236UMt5V9zp1KimGVDHjMATGUMlzU6t0zslmw==" crossorigin="" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>Rotterdam North Community Science</h1>
+      <p class="tagline">Neighborhood environmental insights powered by residents.</p>
+    </div>
+    <nav class="quick-links">
+      <a href="#map">Map</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#privacy">Privacy</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="sidebar">
+      <section class="auth-card" id="auth-card">
+        <h2>Account</h2>
+        <form id="login-form" class="auth-form">
+          <label>
+            <span>Username</span>
+            <input type="text" id="username" autocomplete="username" required>
+          </label>
+          <label>
+            <span>Password</span>
+            <input type="password" id="password" autocomplete="current-password" required>
+          </label>
+          <button type="submit" class="primary">Log in</button>
+        </form>
+        <p id="auth-message" class="auth-message" role="alert"></p>
+        <div class="account-info hidden" id="account-info">
+          <p class="welcome">Welcome, <span id="account-name"></span></p>
+          <p class="role-label">Role: <span id="account-role"></span></p>
+          <button id="logout-btn" class="secondary">Log out</button>
+        </div>
+        <details class="demo-help">
+          <summary>Demo credentials</summary>
+          <ul>
+            <li><strong>Owner 1:</strong> alex / harborlight</li>
+            <li><strong>Owner 2:</strong> fatima / greenhaven</li>
+            <li><strong>Public viewer:</strong> public / openrotterdam</li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="owner-controls hidden" id="owner-controls">
+        <h2>Your measurements</h2>
+        <p class="owner-hint">Toggle visibility to decide what appears on the public map.</p>
+        <div id="owner-measurements" class="owner-measurements"></div>
+      </section>
+
+      <section class="dashboard" id="dashboard">
+        <h2>Neighborhood dashboard</h2>
+        <div class="stats-grid" id="stats-grid">
+          <div class="stat">
+            <h3>Houses sharing data</h3>
+            <p id="stat-houses">-</p>
+          </div>
+          <div class="stat">
+            <h3>Total measurements</h3>
+            <p id="stat-measurements">-</p>
+          </div>
+          <div class="stat">
+            <h3>Most active metric</h3>
+            <p id="stat-top-metric">-</p>
+          </div>
+          <div class="stat">
+            <h3>Latest update</h3>
+            <p id="stat-latest-date">-</p>
+          </div>
+        </div>
+        <div class="trend-list">
+          <h3>Metric trends</h3>
+          <ul id="trend-list"></ul>
+        </div>
+      </section>
+    </section>
+
+    <section class="map-panel">
+      <div id="map" class="map" aria-label="Map of Rotterdam North community measurements"></div>
+      <section class="details" id="details-panel">
+        <header class="details-header">
+          <div>
+            <h2 id="details-title">Select a house to explore its data</h2>
+            <p id="details-address"></p>
+          </div>
+          <select id="metric-select" aria-label="Select measurement type"></select>
+        </header>
+        <canvas id="history-chart" width="600" height="260" role="img" aria-label="Measurement history chart"></canvas>
+        <div class="measurement-table" id="measurement-table"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="app-footer" id="privacy">
+    <h2>Privacy first</h2>
+    <p>
+      Data shared on the public map is opt-in and controlled by each homeowner. Use the owner login to manage visibility for your property.
+    </p>
+    <p>
+      The demo stores settings in-memory within the Cloudflare Worker. Connect your own data sources or KV storage for production deployments.
+    </p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha512-RcPiyM+az2bmiFjCwXTlzAIXazhbugzuDUFcPRl1YpRP70dNDO7xjMnIKPQ4j/wZUp3NE6BPcAckBW4AWu8gSA==" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js" integrity="sha384-zfV9x+G38CA0nVddOZXS6jttuPAHyBs+K6TfGsDzpDHK5vVsQt1zAr72Xd1LSeX8" crossorigin="anonymous"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

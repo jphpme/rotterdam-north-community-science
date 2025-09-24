@@ -1,0 +1,10 @@
+name = "rotterdam-north-community-science"
+main = "worker/src/worker.js"
+compatibility_date = "2023-10-04"
+
+[dev]
+port = 8787
+
+[vars]
+# Adjust this to your deployed frontend origin for stricter CORS in production
+ALLOWED_ORIGIN = "*"

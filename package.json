@@ -1,0 +1,13 @@
+{
+  "name": "rotterdam-north-community-science",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modern web app and Cloudflare Worker for Rotterdam North community science data",
+  "scripts": {
+    "dev:worker": "wrangler dev",
+    "deploy:worker": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.28.0"
+  }
+}
